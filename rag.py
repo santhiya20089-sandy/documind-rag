@@ -10,7 +10,7 @@ from rank_bm25 import BM25Okapi
 from sentence_transformers import SentenceTransformer
 
 EMBED_MODEL = "BAAI/bge-small-en-v1.5"
-MIN_SCORE = 0.35  # below this similarity the question is treated as out of scope
+MIN_SCORE = 0.55 # below this similarity the question is treated as out of scope
 
 SYSTEM = (
     "You answer questions strictly using the provided context. "
